@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Fri 27 Nov 2026 01:37:59 AM EST
+
+- Created simple-snake repo/project.
+
 ### Sat 21 Nov 2026 06:17:46 AM EST
 
 - Restore Phoebe's automounts with IPv4/TCP defaults for its FreeIPA
