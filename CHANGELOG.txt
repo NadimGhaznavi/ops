@@ -10,7 +10,8 @@ project or repository.
 
 ### Sun 29 Nov 2026 01:56:31 PM EST
 
-- Troubleshooting automounter failure on kermit.
+- Troubleshooting automounter failure on neuromancer. Root cause was autofs starting
+before sssd automount socket was available: Autofs didn't get the FreeIPA map.
 
 ### Sun 29 Nov 2026 07:10:16 AM EST
 
