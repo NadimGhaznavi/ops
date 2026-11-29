@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Sun 29 Nov 2026 01:56:31 PM EST
+
+- Troubleshooting automounter failure on kermit.
+
 ### Sun 29 Nov 2026 07:10:16 AM EST
 
 - Setup a 10 Gb swapfile on Sally (the OOM killer will killing VS Code).
