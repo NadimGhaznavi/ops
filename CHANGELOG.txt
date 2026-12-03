@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Thu 03 Dec 2026 03:59:20 AM EST
+
+- Troubleshooting infrastructure problems. Both IPA servers were offline, disrupting DNS. Issue has been resolved, but RCA is still pending.
+
 ### Sun 29 Nov 2026 01:56:31 PM EST
 
 - Troubleshooting automounter failure on neuromancer. Root cause was autofs starting
