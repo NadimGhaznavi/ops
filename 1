@@ -1,0 +1,157 @@
+# Changelog
+
+All changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+This changelog is for tracking operations work that does not fall under a specific 
+project or repository.
+
+### Sun 06 Dec 2026 08:56:45 AM EST
+
+- Investigate why automounts are failing on neuromancer. RCA racecondition between autofs and sssd.
+
+### Sun 06 Dec 2026 08:11:42 AM EST
+
+- Investigate Islands: RCA was incorrect network cabling.
+
+### Sun 06 Dec 2026 05:39:30 AM EST
+
+- Investigating DNS mismatch for paris. RCA was an incorrect /etc/hosts entry.
+
+### Thu 03 Dec 2026 03:59:20 AM EST
+
+- Troubleshooting infrastructure problems. Both IPA servers were offline, disrupting DNS. Issue has been resolved, but RCA is still pending.
+
+### Sun 29 Nov 2026 01:56:31 PM EST
+
+- Troubleshooting automounter failure on neuromancer. Root cause was autofs starting
+before sssd automount socket was available: Autofs didn't get the FreeIPA map.
+
+### Sun 29 Nov 2026 07:10:16 AM EST
+
+- Setup a 10 Gb swapfile on Sally (the OOM killer will killing VS Code).
+
+### Fri 27 Nov 2026 01:37:59 AM EST
+
+- Created simple-snake repo/project.
+
+### Sat 21 Nov 2026 06:17:46 AM EST
+
+- Restore Phoebe's automounts with IPv4/TCP defaults for its FreeIPA
+  `auto.imports` and `auto.ipahome` maps in
+  `/etc/auto.master.d/10-ipa-nfs-ipv4.autofs`.
+- Remove four confirmed stale Wintermute AAAA records from shared FreeIPA
+  DNS with approval, retaining both valid published IPv6 addresses. Save
+  the original records and rollback script on Wintermute under
+  `/var/tmp/ops-wintermute-dns-20261121T111711Z`.
+- Flush Phoebe's DNS cache and verify fresh share and home mounts in
+  0.11 and 0.66 seconds, home-directory read/write access, and enabled
+  autofs/SSSD services. Confirm Kermit answers DNS over IPv6 UDP and TCP.
+
+### Sat 21 Nov 2026 05:44:05 AM EST
+
+- Troubleshooting phoebe's cmdb patch failures.
+
+### Thu 19 Nov 2026 05:56:02 PM EST
+
+- Traced the MyCount root cause to a stale DNS record on kermit.
+- Flushing DNS fixed it. Documenting the fix on the KB FreeIPA page.
+
+### Thu 19 Nov 2026 05:23:42 PM EST
+
+- Investigated why MyCount wasn't working.
+  - BMDynIP was failing it's authentication.
+  - Generated new GoDaddy token and installed it.
+  - Switching to BMDynIP project for permanent fix.
+
+### Mon 16 Nov 2026 11:53:01 PM EST
+
+- Investigated and resolved neuromancer down issue
+- Working to validate everything after the cable to fibre cutover
+
+### Sat 14 Nov 2026 02:41:05 PM EST
+
+- Troubleshoot admin access to kermit
+
+### Sat 14 Nov 2026 02:36:08 PM EST
+
+- Promote Paris to a FreeIPA replica with integrated DNS and CA services.
+- Configure both IPA DNS servers persistently on all eight realm hosts.
+- Document replica setup and client configuration requirements in the KB
+  FreeIPA procedure; verify replication, DNS and direct Paris authentication.
+
+### Sat 14 Nov 2026 01:28:56 PM EST
+
+- Add the BMForge project, constants, localization and installation skills,
+  pinned to revision 29a100c39997 with a local manager and lock file.
+
+### Sat 14 Nov 2026 01:24:28 PM EST
+
+- Configure Paris to be FreeIPA replica.
+
+### Sat 14 Nov 2026 07:20:10 AM EST
+
+- Troubleshooting automounter on paris.
+
+### Sat 14 Nov 2026 06:58:24 AM EST
+
+- Enrolling Islands into the FreeIPA realm.
+
+### Sat 14 Nov 2026 06:40:30 AM EST
+
+- Troubleshooting why neuromancer isn't showing up in DNS.
+
+### Fri 13 Nov 2026 10:29:53 PM EST
+
+- Setup centralized `search lab.osoyalce.com` DNS config with FreeIPA.
+
+### Fri 13 Nov 2026 07:00:37 PM EST
+
+- FreeIPA rollout on neuromancer.
+
+### No timestamp
+
+- Setup Codex FreeIPA account
+- Learning how to setup paris as a FreeIPA replica
+- FreeIPA automounter maps are now working e.g. /imports/disk1
+- Cleaned out all automounter FreeIPA configs: Fresh start.
+- Configured indirect FreeIPA automounter map for /imports/disk1
+- Configured FreeIPA automounted homedirs
+- Configured FreeIPA sudo access
+- Troubleshooting FreeIPA and ssh access
+- Add Bingo to the domain
+- Configured nadim account
+- Finished work to add bingo to the FreeIPA realm.
+
+### Sun 08 Nov 2026 06:29 AM EST
+
+- Created a Fedora KB page mapping `apt` to `dnf`.
+
+### Sun 08 Nov 2026 05:51 AM EST
+
+- Ongoing work setting up FreeIPA on Kermit and Paris
+- Learning the FreeIPA software
+  - LDAP refresher
+  - Kerberos refresher
+
+### Sat 07 Nov 2026 05:15 PM EST
+
+- Downloaded and installed Fedora Server 45 onto kermit
+
+### Fri 06 Nov 2026 05:21 AM EST
+
+- Created llamasrv project. Setup CNAME and local repo.
+- Deleted old llama-server project. 
+
+### Fri 06 Nov 2026 04:45 AM EST
+
+- Created nd3g GitHub project, setup CNAME, cloned and configured local repo.
+
+### Fri 06 Nov 2026 02:31 AM EST
+
+- Audit `_config.yml` for MyCount analytics.
+- Created current releases on GitHub for all of my Open Source projects.
+
+
