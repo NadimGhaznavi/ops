@@ -8,9 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Sun 06 Dec 2026 02:19:14 PM EST
+
+- Investigate why Islands DNS is failing to resolve the NFS server. RCA found a missing reverse PTR record for wintermute, the NFS server. There's also no IPv6 reverse zone. Fixed both issues.
+
 ### Sun 06 Dec 2026 08:56:45 AM EST
 
-- Investigate why automounts are failing on neuromancer. RCA racecondition between autofs and sssd.
+- Investigate why automounts are failing on neuromancer. RCA found a race condition between autofs and sssd.
 
 ### Sun 06 Dec 2026 08:11:42 AM EST
 
