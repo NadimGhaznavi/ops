@@ -8,6 +8,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Wed 09 Dec 2026 02:24:52 AM EST
+
+- Install fedora VM SSH keys into GitHub
+- Patch and restart fedora VM
+
 ### Sun 06 Dec 2026 02:19:14 PM EST
 
 - Investigate why Islands DNS is failing to resolve the NFS server. RCA found a missing reverse PTR record for wintermute, the NFS server. There's also no IPv6 reverse zone. Fixed both issues.
