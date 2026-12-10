@@ -8,6 +8,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Thu 10 Dec 2026 03:19:49 AM EST
+
+- Add Islands to the FreeIPA domain.
+  - Remove old islands records from FreeIPA
+
+### Wed 09 Dec 2026 03:15:55 AM EST
+
+- Rebuild Debian Islands machine into a Fedora host.
+
 ### Wed 09 Dec 2026 02:24:52 AM EST
 
 - Install fedora VM SSH keys into GitHub
