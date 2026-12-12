@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Sat 12 Dec 2026 06:43:04 PM EST
+
+- Moved drive from Wintermute to Neuromancer. 
+- New NFS on Neuromancer isn't starting up. RCA: Missing NFS principal in FreeIPA
+  - Installed its key on neuromancer, and restarted
+
 ### Sat 12 Dec 2026 06:22:28 AM EST
 
 - Planned K3s rollout.
