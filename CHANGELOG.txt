@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Sat 12 Dec 2026 06:22:28 AM EST
+
+- Planned K3s rollout.
+- Moved files to free up space on Wintermute
+- Enrolled Wintermute and Neuromancer as K3s agent nodes.
+- Planned BMDynIP containerization.
+
 ### Fri 11 Dec 2026 04:44:36 AM EST
 
 - Fix automounter on Islands.
