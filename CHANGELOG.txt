@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Sun 13 Dec 2026 01:18:40 PM EST
+
+- Added a drive to Paris.
+- Brought 1.8 TiB online on Islands.
+- Brought 1 TiB online on Kermit.
+- Deployed a MariaDB cluster on paris, islands, and kermit.
+
 ### Sun 13 Dec 2026 03:49:52 AM EST
 
 - Create new BMConHub project for housing a local container registry.
