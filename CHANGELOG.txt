@@ -10,7 +10,8 @@ project or repository.
 
 ### Sat 12 Dec 2026 06:56:40 PM EST
 
-- Troubleshooting NFS problems on wintermute. RCA: Missing FreeIPA creds and stale mount."
+- Troubleshooting NFS problems on wintermute. RCA: Missing FreeIPA creds and stale mount.
+- Troubleshooting Islands. BIOS checksum error. Reloaded defaults.
 
 ### Sat 12 Dec 2026 06:43:04 PM EST
 
