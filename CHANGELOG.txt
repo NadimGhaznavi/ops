@@ -8,6 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Sun 13 Dec 2026 03:49:52 AM EST
+
+- Create new BMConHub project for housing a local container registry.
+
+### Sat Dec 12 07:13:58 PM EST 2026
+
+- Create new BMSMTP project.
+
 ### Sat 12 Dec 2026 06:56:40 PM EST
 
 - Troubleshooting NFS problems on wintermute. RCA: Missing FreeIPA creds and stale mount.
