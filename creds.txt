@@ -1,0 +1,89 @@
+Absolutely, Nadim. I'd make **`bmforge-credentials` a mandatory core skill**, alongside the existing four baseline skills.
+
+| Core skill | Responsibility |
+|---|---|
+| `bmforge-project` | Architecture and engineering standards |
+| `bmforge-constants` | Constants and identifiers |
+| `bmforge-localization` | Localization |
+| `bmforge-installation` | Installation and upgrades |
+| **`bmforge-credentials`** | **Credential provisioning, storage, access and management** |
+
+Every project inherits the standard, regardless of its deployment model.
+
+## 1. Credential coverage
+
+- MariaDB accounts and passwords
+- API keys and access tokens
+- TLS certificates and private keys
+- FreeIPA service principals and keytabs
+- SSH keys
+- Container registry credentials
+- Application-specific secrets
+
+## 2. Standardized operations
+
+I'd introduce a canonical, project-owned management script.
+
+```bash
+scripts/credentials.sh provision
+scripts/credentials.sh verify
+scripts/credentials.sh status
+scripts/credentials.sh rotate
+scripts/credentials.sh revoke
+```
+
+Each operation would support `--check` where applicable.
+
+Provisioning would be idempotent. Existing valid credentials would be reused. Rotation and revocation would always be explicit operations.
+
+## 3. Credential storage
+
+Given your infrastructure, I'd propose the following starting architecture.
+
+| Environment | Storage or delivery mechanism |
+|---|---|
+| Infrastructure | FreeIPA, Kerberos and IPA Vault |
+| Native applications | Protected files under `/etc/<application>/` |
+| K3s applications | Kubernetes Secrets mounted as files |
+| Development | Protected user-specific credential files |
+| Container builds | Temporary build secrets when required |
+
+FreeIPA Vault would be my preferred candidate for centralized secret storage in your lab. We should establish exactly which credentials it owns before committing to that design.
+
+## 4. Lifecycle contract
+
+| Operation | Credential behaviour |
+|---|---|
+| Install | Provision missing credentials |
+| Upgrade | Preserve and verify |
+| Container build | Exclude credentials from images |
+| Deployment | Deliver required credentials |
+| Migration | Restore access to existing credentials |
+| Removal | Preserve credentials |
+| Reinstallation | Reuse and verify |
+| Decommission | Explicitly revoke and destroy |
+
+That last distinction is important. **Removal and permanent decommissioning are different operations.**
+
+## 5. BMForge integration
+
+I'd have each application declare its credential requirements in a standardized, non-secret manifest.
+
+```yaml
+credentials:
+  database:
+    type: mariadb
+    account: bmdynip
+
+  godaddy:
+    type: api-token
+    provider: godaddy
+```
+
+The canonical scripts handle the mechanics. The application declares what it requires.
+
+This would also close a gap in the containerization skill we just released. It currently assumes that the database login already exists. The new core skill would own that responsibility.
+
+And eventually, CMDB could inventory credential ownership, expiration dates and rotation status without ever accessing secret values.
+
+**One credential management standard across the entire Bear & Moose ecosystem.** That's where I'd take this.
