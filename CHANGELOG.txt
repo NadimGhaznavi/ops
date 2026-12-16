@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This changelog is for tracking operations work that does not fall under a specific 
 project or repository.
 
+### Wed 16 Dec 2026 04:57:31 PM EST
+
+- Flagged badblocks and remounted drive on paris.
+
 ### Tue 15 Dec 2026 03:19:51 AM EST
 
 - Outlined credential management work.
